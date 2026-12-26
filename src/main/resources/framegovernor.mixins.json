@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.framegovernor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "ChunkBatchMixin", "PlayerChunkSenderMixin", "ParticleMixin", "EntityCullMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

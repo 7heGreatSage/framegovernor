@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "framegovernor",
+  "version": "1.0.0",
+  "name": "Frame Governor",
+  "description": "Chunk pacing, distance-based detail and bottleneck detection.",
+  "environment": "client",
+  "mixins": ["framegovernor.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21" }
+}
